@@ -1,16 +1,36 @@
 # ID-Profanity-Filter Wiki
 
+## Sidebar
+
+- **🏠 [[Home](https://github.com/SideeID/id-profanity-filter/wiki/Home/_edit#overview)](#overview)**
+- **📦 Getting Started**
+  - [[Installation](https://github.com/SideeID/id-profanity-filter/wiki/Home/_edit#installation)](#installation)
+  - [[Basic Usage](https://github.com/SideeID/id-profanity-filter/wiki/Home/_edit#basic-usage)](#basic-usage)
+- **⚙️ Configuration**
+  - [[Advanced Configuration](https://github.com/SideeID/id-profanity-filter/wiki/Home/_edit#advanced-configuration)](#advanced-configuration)
+  - [[Presets](https://github.com/SideeID/id-profanity-filter/wiki/Home/_edit#presets)](#presets)
+- **📚 API**
+  - [[API Reference](https://github.com/SideeID/id-profanity-filter/wiki/Home/_edit#api-reference)](#api-reference)
+  - [[Methods Overview](https://github.com/SideeID/id-profanity-filter/wiki/Home/_edit#main-methods)](#main-methods)
+- **🌍 Language Support**
+  - [[Regional Support](https://github.com/SideeID/id-profanity-filter/wiki/Home/_edit#regional-support)](#regional-support)
+  - [[Word Categories](https://github.com/SideeID/id-profanity-filter/wiki/Home/_edit#categories)](#categories)
+- **🤝 Community**
+  - [[Contributing](https://github.com/SideeID/id-profanity-filter/wiki/Home/_edit#contributing)](#contributing)
+  - [[Support](https://github.com/SideeID/id-profanity-filter/wiki/Home/_edit#support)](#support)
+- **📄 [[License](https://github.com/SideeID/id-profanity-filter/wiki/Home/_edit#license)](#license)**
+
 ## Table of Contents
-1. [[Overview](https://github.com/SideeID/id-profanity-filter/wiki/_new#overview)](#overview)
-2. [[Installation](https://github.com/SideeID/id-profanity-filter/wiki/_new#installation)](#installation)
-3. [[Basic Usage](https://github.com/SideeID/id-profanity-filter/wiki/_new#basic-usage)](#basic-usage)
-4. [[Advanced Configuration](https://github.com/SideeID/id-profanity-filter/wiki/_new#advanced-configuration)](#advanced-configuration)
-5. [[API Reference](https://github.com/SideeID/id-profanity-filter/wiki/_new#api-reference)](#api-reference)
-6. [[Presets](https://github.com/SideeID/id-profanity-filter/wiki/_new#presets)](#presets)
-7. [[Regional Support](https://github.com/SideeID/id-profanity-filter/wiki/_new#regional-support)](#regional-support)
-8. [[Categories](https://github.com/SideeID/id-profanity-filter/wiki/_new#categories)](#categories)
-9. [[Contributing](https://github.com/SideeID/id-profanity-filter/wiki/_new#contributing)](#contributing)
-10. [[License](https://github.com/SideeID/id-profanity-filter/wiki/_new#license)](#license)
+1. [[Overview](https://github.com/SideeID/id-profanity-filter/wiki/Home/_edit#overview)](#overview)
+2. [[Installation](https://github.com/SideeID/id-profanity-filter/wiki/Home/_edit#installation)](#installation)
+3. [[Basic Usage](https://github.com/SideeID/id-profanity-filter/wiki/Home/_edit#basic-usage)](#basic-usage)
+4. [[Advanced Configuration](https://github.com/SideeID/id-profanity-filter/wiki/Home/_edit#advanced-configuration)](#advanced-configuration)
+5. [[API Reference](https://github.com/SideeID/id-profanity-filter/wiki/Home/_edit#api-reference)](#api-reference)
+6. [[Presets](https://github.com/SideeID/id-profanity-filter/wiki/Home/_edit#presets)](#presets)
+7. [[Regional Support](https://github.com/SideeID/id-profanity-filter/wiki/Home/_edit#regional-support)](#regional-support)
+8. [[Categories](https://github.com/SideeID/id-profanity-filter/wiki/Home/_edit#categories)](#categories)
+9. [[Contributing](https://github.com/SideeID/id-profanity-filter/wiki/Home/_edit#contributing)](#contributing)
+10. [[License](https://github.com/SideeID/id-profanity-filter/wiki/Home/_edit#license)](#license)
 
 ## Overview
 
